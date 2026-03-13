@@ -1,0 +1,2 @@
+# FINAUTOMATED
+Financial repository
